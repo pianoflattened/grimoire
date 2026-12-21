@@ -67,6 +67,7 @@ browser using this tool\
 ## TODO
 - chromium support
 - installer script
+- simplify this readme
 
 [beval]: https://github.com/h43z/beval
 [ext]: https://addons.mozilla.org/en-US/firefox/addon/beval/
