@@ -62,7 +62,11 @@ are going to use it i would take care only to do it on a personal machine that
 you share with no one. i believe the license this software comes with already
 absolves me of it, but i will reiterate that part of it: i am not responsible
 for whatever malicious scripts you might accidentally give access to your web
-browser using this tool
+browser using this tool\
+
+## TODO
+- chromium support
+- installer script
 
 [beval]: https://github.com/h43z/beval
 [ext]: https://addons.mozilla.org/en-US/firefox/addon/beval/
